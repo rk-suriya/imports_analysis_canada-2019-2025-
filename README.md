@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://i.imgur.com/4bqY6io.png" alt="Canada Imports SQL Analysis Banner" width="80%">
+  <img src="https://placehold.co/1200x300/1a1a1a/f5f5f5?text=Canada+Imports+SQL+Analysis+%7C+2019-2025" width="80%">
 </p>
 
 <p align="center">
